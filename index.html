@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BERSAB — Catálogo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <a class="logo" href="#">
+    <div class="logo-mark">B</div>
+    BERSAB
+  </a>
+
+  <nav>
+    <span class="nav-label">Nueva Colección</span>
+  </nav>
+
+  <div class="header-icons">
+    <button title="Buscar" aria-label="Buscar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+    </button>
+    <button title="Cuenta" aria-label="Cuenta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+        <circle cx="12" cy="7" r="4"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+
+  <!-- LEFT: TEXT -->
+  <div class="panel-text">
+    <div class="panel-text-inner" id="textPanel">
+
+      <p class="eyebrow">Nueva Colección</p>
+
+      <h1 class="product-title"><span id="productName">MONKLER</span><span class="color-name" id="colorName">PERLA</span></h1>
+
+      <div class="divider-line"></div>
+
+      <p class="desc" id="productDesc">Diseñada para destacar. Su acabado brillante y acolchado premium combinan estilo y funcionalidad en cada detalle. Ligera, abrigada y perfecta para cualquier ocasión.</p>
+
+      <p class="size-label">Talles</p>
+      <div class="sizes" id="sizes">
+        <button class="size-btn">S</button>
+        <button class="size-btn active">M</button>
+        <button class="size-btn">L</button>
+        <button class="size-btn">XL</button>
+      </div>
+
+      <div class="price-row">
+        <span class="price-symbol">$</span>
+        <span class="price-value" id="priceValue">89.999</span>
+      </div>
+      <p class="shipping-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="3" width="15" height="13" rx="1"/>
+          <path d="m16 8 5 1v6h-5V8z"/>
+          <circle cx="5.5" cy="18.5" r="2.5"/>
+          <circle cx="18.5" cy="18.5" r="2.5"/>
+        </svg>
+        Envío gratis a todo el país
+      </p>
+
+      <div class="cta-row">
+        <a class="btn-primary" id="ctaWhatsapp" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        <a class="btn-secondary" id="ctaSecondary" href="#" target="_blank" rel="noopener">Ver más</a>
+      </div>
+
+      <div class="color-section">
+        <p class="color-label">Color</p>
+        <div class="swatches-row" id="swatches"></div>
+      </div>
+
+      <div class="features-strip" id="features"></div>
+
+    </div>
+  </div>
+
+  <!-- RIGHT: PHOTO -->
+  <div class="panel-photo">
+
+    <div class="model-photo">
+      <img src="model-monkler-plata.png" id="modelImg" alt="Modelo"/>
+    </div>
+
+    <div class="photo-vignette"></div>
+
+    <div class="product-tag">
+      <span class="tag-label" id="tagLabel">Colección 2025</span>
+      <div class="tag-dot"></div>
+    </div>
+
+    <div class="jacket-stage">
+      <div class="jacket-wrap" id="jacket">
+        <div class="jacket-shadow"></div>
+        <img class="jacket-img" src="mockup-monkler-plata.png" id="jacketImg" alt="Campera"/>
+      </div>
+    </div>
+
+    <!-- Mobile swatches bar — visible only on mobile, sits at bottom of photo -->
+    <div class="mobile-swatches-bar" id="mobileSwatches"></div>
+
+    <!-- Navigation arrows -->
+    <button class="nav-arrow nav-arrow-prev" id="prevBtn" aria-label="Modelo anterior">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+    <button class="nav-arrow nav-arrow-next" id="nextBtn" aria-label="Modelo siguiente">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+
+    <div class="dots" id="dots"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

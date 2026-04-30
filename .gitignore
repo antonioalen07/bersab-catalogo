@@ -1,0 +1,15 @@
+# Archivos de diseño y extracción (no necesarios en producción)
+design_extracted/
+design_fetch
+design_fetch.gz
+design_fetch.html
+
+# Scripts de procesamiento internos
+process_360.py
+process_360_24.py
+process_360_60.py
+
+# Copias y originales de imágenes
+*.original.png
+*- copia.png
+* - copia.png
